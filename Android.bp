@@ -3343,6 +3343,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/camera.trinket.so",
             ],
             shared_libs: [
+                "libcamera_shim",
                 "liblog",
                 "libhardware",
                 "libutils",
